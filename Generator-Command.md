@@ -10,6 +10,8 @@ Fallback: Permission Level 3
 
 `/dim generator [overrides]`
 
-`overrides`: Generator Override Argument Type. Changes the properties of the generator being saved to the player
+`overrides`: Generator Argument Type. Changes the properties of the generator being saved to the player
 
 Where an override for a property is not specified, the property from the player's current world's generator is used
+
+See [Generator Argument Type](https://github.com/QuiltServerTools/Interdimensional/wiki/Generator-Argument-Type)
