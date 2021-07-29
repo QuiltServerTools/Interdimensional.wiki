@@ -12,6 +12,6 @@ This argument takes a series of properties in the format below:
 
 `generator` - Dimension - Sets the generator of the world to the same as the dimension specified
 
-`custom_generator` - Boolean - Controls whether to use the generator specified with /dim generator. Is overridden by generator
+`custom_generator` - Boolean - Controls whether to use the generator specified with /dim generator. Is overridden by `generator`
 
 `difficulty` - (peaceful | easy | normal | hard) - Sets the difficulty in a world
