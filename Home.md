@@ -4,8 +4,10 @@
 
 ### Commands
 
-[Create command](https://github.com/QuiltServerTools/Interdimensional/wiki/Create-Command)
+[Create Command](https://github.com/QuiltServerTools/Interdimensional/wiki/Create-Command)
 
-[Delete command](https://github.com/QuiltServerTools/Interdimensional/wiki/Delete-Command)
+[Delete Command](https://github.com/QuiltServerTools/Interdimensional/wiki/Delete-Command)
 
-[Generator command](https://github.com/QuiltServerTools/Interdimensional/wiki/Generator-Command)
+[Generator Command](https://github.com/QuiltServerTools/Interdimensional/wiki/Generator-Command)
+
+[Portal Command](https://github.com/QuiltServerTools/Interdimensional/wiki/Portal-Comamnd)
