@@ -10,4 +10,4 @@
 
 [Generator Command](https://github.com/QuiltServerTools/Interdimensional/wiki/Generator-Command)
 
-[Portal Command](https://github.com/QuiltServerTools/Interdimensional/wiki/Portal-Comamnd)
+[Portal Command](https://github.com/QuiltServerTools/Interdimensional/wiki/Portal-Command)
